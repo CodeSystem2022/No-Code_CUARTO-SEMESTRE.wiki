@@ -98,4 +98,7 @@ En la Tecnicatura del Cuarto Semestre, la primera semana de clases, que comenzó
 
 #### 1.5 Inicio de Pruebas
 
+#### Clase 11 Ejercicios Java avanzado
+-[Instrucciones ](https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=24654)
+
 
